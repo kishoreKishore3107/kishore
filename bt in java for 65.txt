@@ -1,0 +1,644 @@
+1.
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+    Scanner sc=new Scanner(System.in);
+    int a = sc.nextInt();
+    int b = sc.nextInt();
+    if(a>b)
+    System.out.println(a);
+    else 
+    System.out.println(b);
+  }
+}
+2.
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner s=new Scanner(System.in);
+      int a=s.nextInt();
+      if(a%2==0)
+      {
+      System.out.println("EVEN");
+      }
+      else{
+      System.out.println("ODD");
+      }
+      
+    }
+}
+3.
+import java.util.Scanner;
+
+public class NumberCheck {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        
+        if (num > 0) {
+            System.out.println("POSITIVE");
+        } else if (num < 0) {
+            System.out.println("NEGATIVE");
+        } else {
+            System.out.println("ZERO");
+        }
+        
+        sc.close();
+    }
+}
+4.
+import java.util.Scanner;
+
+public class DivisibleBy3Or5 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        
+        if (num % 3 == 0 || num % 5 == 0) {
+            System.out.println("YES");
+        } else {
+            System.out.println("NO");
+        }
+        
+        sc.close();
+    }
+}
+5.
+import java.util.Scanner;
+
+public class AbsoluteValue {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        
+        // Using Math.abs() to get the absolute value
+        int absoluteValue = Math.abs(num);
+        
+        System.out.println(absoluteValue);
+        
+        sc.close();
+    }
+}
+6.
+import java.util.Scanner;
+
+public class LargestOfThree {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+        
+        // Find maximum using Math.max
+        int largest = Math.max(a, Math.max(b, c));
+        
+        System.out.println(largest);
+        
+        sc.close();
+    }
+}
+7.
+import java.util.Scanner;
+
+public class LargestOfThree {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+        
+        // Find maximum using Math.max
+        int largest = Math.max(a, Math.max(b, c));
+        
+        System.out.println(largest);
+        
+        sc.close();
+    }
+}
+8.
+import java.util.Scanner;
+
+public class SecondSmallestOfThree {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+
+        int secondSmallest;
+
+        // Find second smallest by comparing the numbers
+        if ((a > b && a < c) || (a > c && a < b)) {
+            secondSmallest = a;
+        } else if ((b > a && b < c) || (b > c && b < a)) {
+            secondSmallest = b;
+        } else {
+            secondSmallest = c;
+        }
+
+        System.out.println(secondSmallest);
+
+        sc.close();
+    }
+}
+9.
+import java.util.Scanner;
+
+public class TriangleValidation {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int A = sc.nextInt();
+        int B = sc.nextInt();
+        int C = sc.nextInt();
+
+        if (A > 0 && B > 0 && C > 0 && (A + B + C == 180)) {
+            System.out.println("VALID");
+            if (A == B && B == C) {
+                System.out.println("EQUILATERAL");
+            } else if (A == B || B == C || A == C) {
+                System.out.println("ISOSCELES");
+            } else {
+                System.out.println("SCALENE");
+            }
+        } else {
+            System.out.println("NOT VALID");
+            System.out.println();
+        }
+
+        sc.close();
+    }
+}
+10,
+import java.util.Scanner;
+
+public class LeapYearCheck {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int year = sc.nextInt();
+        
+        // Leap year conditions:
+        // 1. Year divisible by 400 OR
+        // 2. Year divisible by 4 but not divisible by 100
+        if ((year % 400 == 0) || ((year % 4 == 0) && (year % 100 != 0))) {
+            System.out.println("YES");
+        } else {
+            System.out.println("NO");
+        }
+        
+        sc.close();
+    }
+}
+11.
+import java.util.Scanner;
+
+public class PalindromeCheck {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+
+        int originalNum = num;
+        int reversedNum = 0;
+
+        while (num > 0) {
+            int digit = num % 10;
+            reversedNum = reversedNum * 10 + digit;
+            num = num / 10;
+        }
+
+        if (originalNum == reversedNum) {
+            System.out.println("YES");
+        } else {
+            System.out.println("NO");
+        }
+
+        sc.close();
+    }
+}
+12
+import java.util.Scanner;
+
+public class WeekdayPrinter {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int day = sc.nextInt();
+
+        String[] weekdays = {
+            "Sunday", "Monday", "Tuesday", "Wednesday",
+            "Thursday", "Friday", "Saturday"
+        };
+
+        if (day >= 0 && day <= 6) {
+            System.out.println(weekdays[day]);
+        } else {
+            System.out.println("Invalid input");
+        }
+        
+        sc.close();
+    }
+}
+13.
+import java.util.Scanner;
+
+public class GradeCalculator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int[] marks = new int[5];
+        int sum = 0;
+
+        for (int i = 0; i < 5; i++) {
+            marks[i] = sc.nextInt();
+            sum += marks[i];
+        }
+
+        double average = (double) sum / 5;
+
+        if (average >= 90) {
+            System.out.println("A");
+        } else if (average >= 80) {
+            System.out.println("B");
+        } else if (average >= 70) {
+            System.out.println("C");
+        } else if (average >= 50) {
+            System.out.println("D");
+        } else {
+            System.out.println("F");
+        }
+
+        sc.close();
+    }
+}
+14.
+import java.util.Scanner;
+
+public class ElectricityBillCalculator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        double units = sc.nextDouble();
+        double bill = 0;
+
+        if (units <= 50) {
+            bill = units * 1;
+        } else if (units <= 150) {
+            bill = 50 * 1 + (units - 50) * 2;
+        } else if (units <= 250) {
+            bill = 50 * 1 + 100 * 2 + (units - 150) * 3;
+        } else {
+            bill = 50 * 1 + 100 * 2 + 100 * 3 + (units - 250) * 4;
+        }
+
+        if (bill > 150) {
+            bill += 0.20 * bill;  // Adding 20% surcharge
+        }
+
+        // Print the bill amount (integer or float as required)
+        if (bill == (int) bill) {
+            System.out.println((int) bill);
+        } else {
+            System.out.println(bill);
+        }
+
+        sc.close();
+    }
+}
+15,
+import java.util.Scanner;
+
+public class DivisibilityCheck {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+
+        if (num % 15 == 0) {
+            System.out.println("HelloWorld");
+        } else if (num % 3 == 0) {
+            System.out.println("Hello");
+        } else if (num % 5 == 0) {
+            System.out.println("World");
+        } else {
+            System.out.println("No");
+        }
+
+        sc.close();
+    }
+}
+16.
+import java.util.Scanner;
+
+public class DivisibilityPrinter {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+
+        if (num % 15 == 0) {
+            System.out.println("HelloWorld");
+        } else if (num % 3 == 0) {
+            System.out.println("Hello");
+        } else if (num % 5 == 0) {
+            System.out.println("World");
+        } else {
+            System.out.println(num);
+        }
+
+        sc.close();
+    }
+}
+17.
+import java.util.Scanner;
+
+public class EvenOddSwitch {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+
+        switch (num % 2) {
+            case 0:
+                System.out.println("EVEN");
+                break;
+            case 1:
+                System.out.println("ODD");
+                break;
+        }
+
+        sc.close();
+    }
+}
+18.
+import java.util.Scanner;
+
+public class HcfLcmCalculator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        
+        // Calculate HCF using Euclidean algorithm
+        int hcf = findHCF(a, b);
+        
+        // Calculate LCM using formula: (a * b) / HCF
+        int lcm = (a * b) / hcf;
+        
+        System.out.println(hcf);
+        System.out.println(lcm);
+        
+        sc.close();
+    }
+    
+    public static int findHCF(int a, int b) {
+        while (b != 0) {
+            int temp = b;
+            b = a % b;
+            a = temp;
+        }
+        return a;
+    }
+}
+19.
+import java.util.Scanner;
+
+public class SumOfDigits {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        
+        int sum = 0;
+        while (num > 0) {
+            sum += num % 10;  // Add last digit to sum
+            num /= 10;        // Remove last digit
+        }
+        
+        System.out.println(sum);
+        
+        sc.close();
+    }
+}
+20.
+import java.util.Scanner;
+
+public class EvenDigits {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int number = sc.nextInt();
+        String numStr = Integer.toString(number);
+
+        boolean foundEven = false;
+        for (int i = 0; i < numStr.length(); i++) {
+            int digit = numStr.charAt(i) - '0';
+            if (digit % 2 == 0) {
+                System.out.println(digit);
+                foundEven = true;
+            }
+        }
+
+        if (!foundEven) {
+            System.out.println(-1);
+        }
+
+        sc.close();
+    }
+}
+21.
+import java.util.Scanner;
+
+public class PalindromeCheck {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+
+        int originalNum = num;
+        int reversedNum = 0;
+
+        while (num > 0) {
+            int digit = num % 10;
+            reversedNum = reversedNum * 10 + digit;
+            num /= 10;
+        }
+
+        if (originalNum == reversedNum) {
+            System.out.println("YES");
+        } else {
+            System.out.println("NO");
+        }
+
+        sc.close();
+    }
+}
+22.
+import java.util.Scanner;
+
+public class CountZeroDigits {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+
+        int count = 0;
+        if (num == 0) {
+            count = 1;  // Special case if input is 0
+        } else {
+            while (num > 0) {
+                int digit = num % 10;
+                if (digit == 0) {
+                    count++;
+                }
+                num /= 10;
+            }
+        }
+        
+        System.out.println(count);
+        
+        sc.close();
+    }
+}
+23.
+import java.util.Scanner;
+
+public class PrimeRangeFinder {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        
+        for (int num = a + 1; num < b; num++) {
+            if (isPrime(num)) {
+                System.out.println(num);
+            }
+        }
+        
+        sc.close();
+    }
+    
+    public static boolean isPrime(int n) {
+        if (n <= 1)
+            return false;
+        
+        for (int i = 2; i <= n / 2; i++) {
+            if (n % i == 0)
+                return false;
+        }
+        return true;
+    }
+}
+24.
+import java.util.Scanner;
+
+public class ArmstrongNumber {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+
+        int originalNum = num;
+        int result = 0;
+        int n = String.valueOf(num).length();
+
+        while (num != 0) {
+            int digit = num % 10;
+            result += Math.pow(digit, n);
+            num /= 10;
+        }
+
+        if (result == originalNum) {
+            System.out.println("YES");
+        } else {
+            System.out.println("NO");
+        }
+
+        sc.close();
+    }
+}
+25.
+import java.util.Scanner;
+
+public class SpecialNumber {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        
+        int originalNum = num;
+        int sum = 0;
+        
+        while (num > 0) {
+            int digit = num % 10;
+            sum += factorial(digit);
+            num /= 10;
+        }
+        
+        if (sum == originalNum) {
+            System.out.println("YES");
+        } else {
+            System.out.println("NO");
+        }
+        
+        sc.close();
+    }
+    
+    // Function to calculate factorial of a digit
+    public static int factorial(int n) {
+        int fact = 1;
+        for (int i = 1; i <= n; i++) {
+            fact *= i;
+        }
+        return fact;
+    }
+}
+26.
+public class HelloWorldPrinter {
+    public static void main(String[] args) {
+        for (int num = 1; num <= 100; num++) {
+            if (num % 15 == 0) {
+                System.out.println("HelloWorld");
+            } else if (num % 3 == 0) {
+                System.out.println("Hello");
+            } else if (num % 5 == 0) {
+                System.out.println("World");
+            } else {
+                System.out.println(num);
+            }
+        }
+    }
+}
+27.
+import java.util.Scanner;
+
+public class MarsNumberChecker {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+
+        int steps = 0;
+        int sum = num;
+
+        while (sum > 9) {
+            sum = digitSum(sum);
+            steps++;
+        }
+
+        if (steps % 2 == 0) {
+            System.out.println("YES");
+        } else {
+            System.out.println("NO");
+        }
+
+        sc.close();
+    }
+
+    // Function to compute sum of digits of a number
+    public static int digitSum(int n) {
+        int total = 0;
+        while (n > 0) {
+            total += n % 10;
+            n /= 10;
+        }
+        return total;
+    }
+}
+
+
